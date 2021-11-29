@@ -1,4 +1,3 @@
-# Plugins
 For all actions below, it is assumed you are already in the "Options"-page. Depending on your browser, clicking the icon in your toolbar should help with that!
 
 # Finding a plugin
