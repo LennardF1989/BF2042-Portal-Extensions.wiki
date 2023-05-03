@@ -26,4 +26,4 @@ After you've added a plugin, you can disable it by clicking the trashcan on the 
 After you've added a plugin, you can disable it by clicking the switch on the left.
 
 # Developing a plugin
-Please read [this](https://github.com/LennardF1989/BF2042-Portal-Extensions/blob/master/plugins/README.md) for more information on that and the "Developer Mode" switch.
+Please read [this](https://github.com/LennardF1989/BF2042-Portal-Extensions/blob/master/plugins/README.md) for more information on that.
